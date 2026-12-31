@@ -1,0 +1,319 @@
+Mexe-Mexe 1.7 · Guide for AI assistants
+
+Read this version in full before answering. Use its rules for this app. If an app detail is absent, say the guide does not specify it. Distinguish solo, Nearby, Play now, Whenever and the Daily puzzle. If the answer depends on the mode, ask which one. Explain rules with invented examples only. Never solve a live move. Direct the player to Hint if available. Use the player’s language.
+
+HOW THIS APP DIFFERS FROM OTHER RUMMY GAMES
+
+Two standard 52-card decks, no jokers or wild cards. Each player starts with 11 cards. Normal victory is emptying your hand in legal groups. There is no discard pile. With N seats, initial stock is 104 minus 11 times N. A six-seat deal leaves 38.
+
+A set is three or four cards of one rank in different suits. Suit order is immaterial. 9♣ 9♥ 9♦ works. 9♣ 9♥ 9♥ fails because a suit repeats. Five of one rank cannot be one set. Color does not matter. Hearts and diamonds are different suits. Two red sixes of different suits can join a third six of another suit.
+
+A run has 3 to 13 different ranks consecutive in one suit, wrapping K to A to 2. All 13 ranks of a suit form a legal run. Q♠ K♠ A♠ 2♠ works. Q♠ K♠ 2♠ lacks A♠. K♠ A♥ 2♠ mixes suits.
+
+A face is rank plus suit. There are two physical copies of each face. Both can be used in different groups. The same face cannot appear twice in one group. 8♥ has rank 8 and suit hearts. Card art does not change identity. Both copies can appear in the same hand.
+
+Your opening is one complete run or set entirely from your own hand. There is no point threshold. The checkmark indicates you have opened. Other players opening does not open you. Once open you can keep playing on the same turn.
+
+You can make several plays in one turn. After you open, you can keep playing and rearranging groups until you tap End turn.
+
+Draw takes one stock card and ends a turn with no play. Voluntary draw permits declining an available play only while stock remains. Some tables require playing when possible. Settings → Gameplay → Allow drawing with a playable hand sets a preference for new tables. The active table rule is authoritative. New Nearby games allow voluntary draws.
+
+With empty stock you must play if possible, even if voluntary draws are enabled. Pass when no play is possible and you have not played. Consecutive passes by all remaining players cause a tie. A play resets passes.
+
+You win by being the first to empty your hand with a legal play.
+
+K–A–2 works in one suit. Ignore house rules about jokers, discards, opening scores and aces. Use the active table’s draw rule.
+
+USING THE TABLE
+
+A fresh normal game starts with a random player. Your own hand is at the bottom. After you, turns go from left to right across the top and wrap back. Departed and timed-out seats are skipped. A solo rematch normally starts with the previous winner, random on a tie. Nearby can recognize a returning winner.
+
+After opening, groups are shared. A card has no permanent owner on the table. Every final group must be legal and cards must be conserved. Example for teaching only, removing 8♣ from 5♣ 6♣ 7♣ 8♣ leaves a run. It can form a set with 8♥ and 8♦.
+
+Dropping the second copy of a middle face on a run can split it into two runs if each has at least three cards. With 3♦ through 7♦ and a second 5♦, the two runs are 3♦ 4♦ 5♦ and 5♦ 6♦ 7♦. There are two physical fives.
+
+After opening, you can break up a set. Use the cards in other groups and make sure every group is valid before you confirm.
+
+One table card may remain in your hand as a pickup. The arrow marks it. It is immediately playable. To take another you must use the pending one first or in that play. Count the pickup in your ending hand. Your hand must be smaller than at turn start. Playing one and taking one as your only play does not suffice. Playing two and taking one reduces by one. A remaining pickup prevents going out even with no other cards.
+
+General learning advice uses invented examples. Open to unlock the table. Look for extensions, then consider splitting long runs, forming sets and using a pickup. Check the remainder after each change. Cards with multiple possible uses can help later. Future draws and hidden hands are unknown.
+
+A teaching example with 6♥ 5♣ 4♣ has consecutive ranks but mixed suits. A hypothetical 6♣ would fit the two clubs. A pair of 9♣ and 10♣ could become a run with 8♣ or J♣. These examples say nothing about a live hand.
+
+PLAYERS AND DEVICES
+
+A table has 2 to 6 seats total including you. Bots count toward 6. Solo is you against 1 to 5 bots. Nearby and online require at least 2 humans. With 7 people use two separate tables, for example 3 and 4.
+
+Each player needs Mexe-Mexe on a compatible Apple device, such as an iPhone or iPad. There’s no Android version.
+
+New game offers Play with bots for solo, Host a table or Find a table for people together, Invite via Game Center or Create a code for remote play, Join by code for a guest. A Nearby listing number is four digits. A Game Center invitation code is seven digits. Never ask for either value.
+
+Bots play locally without an internet connection or Game Center. Saving on another device requires sync. A table can have one human and up to five bots. You can play with bots without Wi-Fi. For Play nearby, everyone needs Wi-Fi switched on, but you don’t need internet or a shared router.
+
+Bots choose moves from their own cards and the table. They can notice when someone has only one or two cards left, just like you. They don’t use the faces of your hidden cards.
+
+You can beat the Aces. Try opening early, then check both ends of every run before drawing. Even a king and an ace can make room for a two.
+
+LEARNING AND TAKING A TURN
+
+On Home, tap Learn to play, then Read the rules. At a table, choose How to play in the table menu.
+
+Learn to play → Quick start teaches opening, rearrangement and a pickup in one guided turn. Teach me offers practice and a pickup exercise. Practice does not count toward the regular record.
+
+Tap a card then a destination, or drag. A dashed slot starts a new group. Red means a group needs work. Gold marks the latest play. A mint insertion marker can show a destination. Hold a group to spread it. Tap the selected table card again to cancel.
+
+Confirm accepts the valid draft. End turn hands off after play. Undo reverses one edit. Restore returns to the last confirmed play. Neither recalls an already sent turn.
+
+Select cards to try an arrangement using that selection. Flick one card up to try it. During an edit use Add cards or tap a group. Turn Auto Play off in Gameplay for manual play. An opening selection can include a complete hand-only opening and extra cards. Both stages must work or neither is kept. Failure of a selection does not rule out every other selection.
+
+When allowed, Hint selects cards and shows any pickup. Show move demonstrates. Preview layout lets you try it. Confirm accepts, Restore backs out. Online players can see hint counts. Show move does not count another hint. On a running timed game, Hint costs 20 seconds even if no play is found. Show move costs 10 more. Manual rearrangement has no separate penalty.
+
+Tap a player's action for details. Table menu → Replay last turn plays public board changes with pause, step and speed controls. In Whenever, Show on table locates cards. Active clocks continue during replay. With a keyboard, Space toggles playback or replays, arrows step and Escape closes.
+
+Hold and drag to order your hand manually. Tap the order label to choose By suit, By rank, Related or As dealt. Related spaces out complete groups and possible pairs. As dealt appends draws. Spread hand separates overlapping cards. Sorting is presentation. A suggested grouping is not a move validator.
+
+Look beside each opponent’s name or on the badge over their card backs. That number is their hand size. Their cards stay hidden.
+
+Where room permits, the deck sits among curved groups with a remaining count. Compact and Flex layouts can place it in the toolbar. Draw below the hand also works during eligible play. Opponent fans can collapse to a count. Auto card size responds to available room. Tidy closes local gaps. Expanding, sorting or rotating does not commit moves.
+
+Expect one new-group target at the beginning of an ordinary local turn. When space allows it appears near your hand and opening groups near their owners. Layout can change while editing.
+
+CLOCKS, HINTS AND BREAKS
+
+Untimed has no countdown. Relaxed starts at 10 minutes with 15 seconds added, Standard 5 minutes plus 10, Blitz 3 minutes plus 5, Lightning 1 minute plus 3. The increment is once per completed turn, draw or pass, not per group. The initial free look ends when anyone draws or puts a card down.
+
+Before starting a game, open Game pace. Pick a time limit or choose Untimed to play without a clock. You can’t change the pace mid-game.
+
+Playing speed changes local bot thinking. Animation speed changes card motion. Online bots use simulated Standard pace. Bots speed up under clock pressure. Instant and Reduce Motion can make reactions still.
+
+With timed charges, Hint needs strictly more than 20 seconds and Show move needs strictly more than 10 seconds. A failed automatic attempt can cost 15 seconds even when that much is not left. Manual play has no separate charge. A running clock still consumes thinking time.
+
+Normal Hint access and automatic arrangement of cards the player selects are different controls. Turning off hints is not the same as disabling an automatic attempt. A miss may have a time or privacy cost.
+
+Opening Help pauses a game against bots. At a multiplayer table, play and clocks continue while you ask.
+
+If you switch apps to take a call, a bot game pauses. Nearby pauses while everyone reconnects. An online clock can keep running. Come back to Mexe-Mexe as soon as you can.
+
+On an eligible timed online or Nearby human turn, use the cup to request a five-minute break. Everyone has one minute to agree before the board changes. Play continues until everyone agrees. To return early everyone must agree within 15 seconds. Otherwise the planned restart stands.
+
+When a player runs out of time they are out. Confirmed plays stand, remaining cards stay out and the other players can continue.
+
+NEARBY · JOINING IN PERSON
+
+Play nearby connects Apple devices in the same place over local or direct peer-to-peer Wi-Fi. Bonjour finds tables. The host manages the game over encrypted links. Internet and Game Center are unnecessary. Use 2 to 6 seats including the host, at least two people and up to four bots. Whenever needs an online table.
+
+Configure name, bots, clock, hints and Table talk before hosting. They are fixed in the waiting room. The human roster can still change. The host handles bots and validates moves.
+
+Find a table starts a search. Pick the host's four-digit listing or use the invitation link or QR. It is distinct from Join by code. The host must approve. An already playing or full table may not be joinable.
+
+An application can expire after a minute. An approved disconnected guest's seat is reserved for 30 seconds before the deal. A matching returning guest can rejoin. A restarted app with the same name can request host approval to reclaim a lobby seat. Explicit Leave releases it.
+
+Ask the host to check the table is open and has a free seat. Keep Wi-Fi on and allow Local Network access on both devices. In Find a table, look for the host’s four-digit number.
+
+A reported local network policy denial triggers Open Settings. An empty list or waiting for approval alone does not establish denial.
+
+The host device manages the authoritative deal. A guest receives the public board, counts and its own hand. Hidden piles on the guest use placeholders. Links are encrypted. Public actions and some previews can be visible. Discovery advertises limited lobby details including the chosen host name and table title.
+
+NEARBY · LOST CONNECTION OR LEAVING
+
+Nearby pauses play and the clocks. Keep everyone in Mexe-Mexe with Wi-Fi on while the table reconnects automatically. Don’t end the game.
+
+A request is an attempt. The host validates seat, revision and move. A lost reply can follow a committed change. A reconnect uses the host snapshot. Temporary previews do not advance the revision.
+
+Guest networks may isolate clients. Hosts and guests may also communicate directly. The game report does not show signal strength, isolation policy or which route was used.
+
+During live Nearby play a confirmed End game for everyone ends that unfinished game for everyone without a new result. A timeout already recorded can remain a loss. There is no host migration or persistent live Nearby save. Rematch starts a new game. Lobby seat recovery is distinct. Go to lobby keeps the current session alive, even during reconnection. While waiting you can take your turn in an existing Whenever game from Home. New games wait until Nearby ends. Return to game reopens it. Recovery returns everyone automatically. Finish before installing updates.
+
+Host again reuses the host's latest setup including name of table, bots, clock, hints and talk. Guests have Find the host’s table. Tapping first does not make the guest host. The host issues a fresh invitation and welcomes guests again. A recognized returning winner goes first, otherwise random. A random deck can change.
+
+Check the host’s board before retrying an action. Keep Wi-Fi enabled. If guest Wi-Fi causes repeated trouble, try a private network before a new game. Never assume a particular network caused the interruption.
+
+GAME CENTER · INVITING AND JOINING
+
+Each online human needs a separate Game Center account. A code avoids the friendship requirement. Both named and code paths offer Play now and Whenever. Online tables have up to six seats, with at least two humans.
+
+Choose friends or recent players through Invite via Game Center. Add bots if desired. A friend receiving an invitation should open it and join. Named and code rooms are separate.
+
+One host creates a code with an open seat for each additional human. Bots count toward six total seats. Share the same invitation privately with the intended group. Game Center friendship is unnecessary.
+
+Tap a shared invitation and confirm or use Join by code with the seven digits. Check with the host that this is the current open invitation. A failed lookup alone does not prove the table ended.
+
+Joining means ready in current online rooms. A room waiting on an invitation differs from a dealt game. The participant holding the opening turn needs the table open to progress. A hosted code room can require the host to start it.
+
+A confirmed missing seat in an undealt room can offer a fresh invitation, new code or replacement with bots. Replacing closes the old table without scoring. Friends must join the new one.
+
+You can play from different places online. Each person needs the app and a Game Center account. Invite them through Game Center or share a code. Choose Whenever if your schedules don’t match.
+
+PLAY NOW AND WHENEVER
+
+Whenever is asynchronous online play chosen in Game pace for named or code invitations. Untimed removes the countdown from regular play. They are different even with no clock. Whenever keeps drafts private on this device and restricts assists. With Assists off, play is manual. Nearby requires live proximity.
+
+Unfinished edits stay on the editing device. Draw, Pass and End turn submit immediately. A private edit is different from a completed handoff. Catch me up summarizes prior action.
+
+In Whenever, with assists on, each turn allows two searches shared between Hint and Auto Play. Failed searches count. Showing or reusing the same suggestion is free. Manual play is free. The button shows remaining assists this turn. The bulb beside a player represents recorded use across the match. Remaining resets on handoff. An incomplete older count may be a lower bound.
+
+≈ is a local estimate. Bank is the last saved time. Online clock values can change on the acting device's next sync. Leaving an active online turn does not pause it.
+
+Live moves is an optional preview of table edits at a Play now game. Hand selection stays private. A laid card may already have been seen when taken back. A preview is not authoritative. A failed Auto Play is a separate visible attempt even with Live moves off.
+
+In Play now, a face-up Auto Play attempt can be visible even with Live moves off. On a miss the cards return. A timed miss costs 15 seconds. Selecting a card alone stays private. In Whenever a failed attempt stays private and uses an assist when enabled.
+
+Game Center is authoritative for online handoffs. An error or missing callback may follow success. A visual rollback is not proof the server rejected the action.
+
+After a handoff Next game can open another table where it is your turn. A banner may offer a switch. A switch warning can mean unconfirmed edits will be discarded.
+
+Regular online nudges have a ten-minute cooldown. Whenever allows a nudge starting a day after handoff, at most once a day per sender on that device. With talk enabled the table may see the joke. Only the current player receives the in-game reminder. Later leaves the bell in Your tables. Game Center may notify others. Acceptance of a reminder does not guarantee delivery.
+
+Settings → Sound and reminders → Turn reminder schedules a local reminder for known unmuted Whenever turns. It depends on this device refreshing and notification permission. Game Center notifications are separate.
+
+ENDING AN ONLINE GAME
+
+Declining an invitation and leaving a waiting room do not change scores. Before any human plays, cancellation can close without scoring if still eligible. The turn holder may need to sync to complete it.
+
+After play starts an eligible table can end without scoring by unanimous human agreement within a day. Bots do not block the vote. Keep playing declines it. Clocks continue until closure. The Table talk switch does not remove voting.
+
+Resignation costs a loss and loses unconfirmed edits. Other players may continue. When alone, Close table can award a win for confirmed resignations. Unclear departures can close without scoring. Returning to the lobby keeps you in an online game. Returning to the lobby isn’t a loss. Resigning from an online game counts as a loss. Discarding a bot game or ending a Nearby game for everyone leaves the score unchanged.
+
+On eligible started Whenever games with voting and no resignations, retirement can be requested seven days after the last handoff. It ends without new scores. The holder's device must sync to finalize. A new move cancels it.
+
+Recently finished can offer a fresh invitation for the same group. The first seat can request the online rematch. An invitation still needs other people to join.
+
+TABLE TALK
+
+Tap Talk by the hand and choose a line or emoji. Refresh offers three new lines. The panel closes after sending. Recent table talk shows recent activity from this visit. Online lines and reactions share a five-second wait. Solo bots have no such wait. There is no free text chat.
+
+Table rules → Table talk is set by the host for the table. Online voting remains available when talk is off. Personal Bot table talk controls bot reactions and solo defaults, separate from the table rule. Open Settings → Table talk and turn off Bot table talk. For a new game, also check Table talk under Table rules.
+
+A ✦ marks on-device suggested Table talk. Availability depends on the device and settings. Only a line the player chooses is shared as their speech. Solo bots can improvise. Regular choices can still work without generation.
+
+Game Center may notify players away from an online table, including Whenever. In-app visibility does not prove a push was sent, shown or read. Notification settings and delivery matter. Local daily reminders are separate.
+
+DAILY PUZZLE
+
+Use all cards from the hand and board in legal groups. Every original physical card must be present exactly once. Emptying the hand while leaving an invalid group is insufficient. This is a rearrangement puzzle without normal turn progression.
+
+The puzzle changes at local calendar midnight. The same local Gregorian date selects the same day's puzzle for the same edition. Different time zones can be on different days simultaneously. Daylight saving does not define a fixed 24-hour countdown. An open puzzle keeps its starting identity across midnight. Saved progress can retain its edition.
+
+Puzzle progress and solved-day streaks are device-local. Days count by solved date. Revisiting the same solved day is not another win. Ordinary game streaks are separate.
+
+Share result produces a postcard including puzzle number, hints and streak. Review shows the solution privately.
+
+SAVES AND HISTORY
+
+Your tables groups invitations, active and waiting games, solo saves and recent results when present. Waiting does not mean it is your turn. Failed refresh differs from a successful empty list.
+
+Unfinished bot games save separately including table edits. Return to the lobby and open a Solo row. Allow time for iCloud before changing devices. Resumed games can skip the original deal. Return to the lobby to save a bot game. Resume it under Your tables. Nearby games stay in memory, so keep the app open. Whenever drafts stay on this device until the table changes.
+
+Conflicting solo copies may represent different moves. Selecting a version can replace progress. Discard bot game removes that round from synced devices without changing scores.
+
+For bots, return to the lobby and let iCloud sync before resuming on the other device. Online games use the same Game Center account. Unsent Whenever drafts stay on the first device. Stay on the original device for Nearby.
+
+Check Your tables on Home and pull down to refresh. For online games, check your Game Center account. For saved bot games, check iCloud. Nearby games need the original live session.
+
+Recently finished includes recorded completed solo, Nearby and Game Center games. Archive on this device hides a result on this device without changing Stats. An unfinished save is different. Aggregate totals cannot recreate individual games without receipts.
+
+Personal results and solo saves sync separately from Game Center invitations. The same iCloud account can combine recorded results by game ID. A Game Center table appearing does not establish that every result journal arrived.
+
+STATS AND TABLE AWARDS
+
+Games played equals wins plus losses plus ties. Win rate is wins divided by games played, rounded for display. A tie is in the denominator. Empty history has no win rate. A win extends the streak. Losses and ties reset it. Example 32 wins, 14 losses and 2 ties gives 48 games and 67%. Practice is excluded. Tap Stats at the bottom of the Home screen to see your results and awards.
+
+Yes, completed games against bots count in Stats. Practice games don’t count. Discarding an unfinished bot game won’t add a loss.
+
+A recorded win with a known hint count of zero counts toward wins without hints. Finished-game hint totals use recorded hints. Whenever assist spend is broader and includes Auto Play and failed searches.
+
+On tracked voluntary-draw games a hit is a play reducing hand size. A draw or end with another reduction available then is one skipped opportunity. The search considers that moment's hand and public table, never future draws. Nine hits and one skip give 90%. Rate is total hits over hits plus skips. No eligible opportunities means no rate. A game lacking full coverage or a conclusive search may not count.
+
+A tracked human on a voluntary-draw table must have at least one hit, zero skips and still be in play. The game must finish by someone going out or a tie. The recipient need not win. This is a table award. It is distinct from win rate, a hint-free win and any platform achievement. A hit reduces your hand. A skip means drawing or ending your turn with a play available at that point.
+
+When recorded, highest qualifying values share the ribbon. The Architect requires at least 2 table cards moved in one play. The Great Escape needs 3 cards played in one go. Sardine Collector needs 3 draws. The Repeat Offender needs 2 Auto Play misses. The Human Sundial needs a decision of at least 20 seconds. The thresholds are minimums. A higher qualifying value can beat yours. A shared award counts once per recipient.
+
+Quick on the Draw compares measured active time per completed turn to the nearest tenth of a second. At least two players must qualify with at least three measured turns each. The lowest qualifying average wins, including ties. A turn can include several plays. Unmeasured intervals need not equal wall time.
+
+With an empty-hand win, Comeback Kid requires having trailed by at least 3 cards. Photo Finish needs positive clock time of at most 5 seconds. The Last Tram needs empty stock when going out. A comeback uses the gap to the smallest opposing hand. A win by default is not an empty-hand finish.
+
+An empty record alone does not identify the cause. Check the iCloud account and allow time to sync. Never advise deleting the app to recover progress.
+
+PREFERENCES AND ACCESSIBILITY
+
+Fresh preferences include Auto table card size, Random deck, system language, Standard play and animation speeds, ordinary two-color suits and unspread hand. Auto Play, Show hints, voluntary draw preference, Live moves, bot talk, on-device improvisation preference, game sounds and turn alerts default on. Full lines instantly defaults off. Availability and table rules can override presentation. Tap Settings at the bottom of Home. During a game, open the table menu and choose Settings.
+
+Choose Settings → Card deck to change card backs. Card deck choices include Clássico, Azulejo, Calçada, Sardinhas, Dourado, Fachadas, Pastéis de Nata and Praia. Deck choice is local artwork. Four-color suits is independent. Random can repeat. Home draws its edge motif per launch. A deal keeps its design while sorting, drawing and resuming.
+
+Turn on Four-color deck in Settings → Card deck. Each suit has its own color and symbol.
+
+Settings offers card sizing and four-color suits. Spread hand reduces overlap. Holding a table group spreads cards. Show full lines instantly removes progressive text. Reduce Motion or Instant can suppress reaction motion.
+
+While setting up your table, tap its title to type a new name. Tap the dice to try a surprise name.
+
+The app supports English and separate Portuguese variants for Portugal and Brazil, with system language as default. Language changes presentation. Players can use different locales at one table. Open Settings → Language and choose English, Portuguese (Brazil), Portuguese (Portugal) or System default.
+
+Open Settings → Sound and reminders and turn off Game sounds.
+
+Mexe-Mexe has no ads, tracking or third-party analytics. iCloud can sync saves and stats. Game Center handles online matches. See Settings → Help and privacy for the privacy policy.
+
+Get help opens Ask Inês. Help pauses bot play and keeps multiplayer clocks running. A network interruption still pauses Nearby. Apple Intelligence can match a question to a reviewed answer on this device. Inês is the help guide and a Regular bot. The app can check a selection locally. The matcher receives a question and topic descriptions, never the full hand.
+
+In Nearby, edit your name and avatar beside Your name. For bots, tap your portrait during setup. Dice can suggest a name. Other Nearby players see your selected identity or initials.
+
+BACKGROUND AND OTHER GAMES
+
+In Portuguese, mexer means to move things around. You rearrange a run, then someone rearranges it again. That’s Mexe-Mexe! Find Our Story in Learn to play.
+
+I don’t know who invented Mexe-Mexe. It’s a rummy game played in Portugal and Brazil. For the family story behind this version, open Learn to play → Our Story.
+
+Try Machiavelli or Carousel. Like Mexe-Mexe, both let you rearrange cards on the table. The rules for opening and using aces can differ.
+
+The developer learned the game from a Portuguese grandmother. The family played together across a language barrier. That is the story of this version, not a claim about who invented the game.
+
+Background only · Pagat on manipulation rummy · https://www.pagat.com/rummy/carousel.html
+
+WHAT THIS GUIDE CANNOT ESTABLISH
+
+This guide cannot inspect a player’s game, account, network, invitations or purchases. It cannot determine the cause of a particular outage, identify who invented the game or establish a first publication date. Never request player names, credentials, codes, screenshots or logs. Use external sources only for clearly attributed general background. Never transfer a rule from another game.
+
+CONTROL NAMES
+English | Português (Portugal) | Português (Brasil)
+New game | Nova partida | Nova partida
+Play with bots | Jogar com robôs | Jogar com robôs
+Host a table | Criar mesa | Criar mesa
+Find a table | Procurar mesa | Procurar mesa
+Ask to join | Pedir para entrar | Pedir para entrar
+Invite via Game Center | Convidar pelo Game Center | Convidar pelo Game Center
+Create a code | Criar um código | Criar um código
+Join by code | Entrar com código | Entrar com código
+Game pace | Ritmo do jogo | Ritmo do jogo
+Whenever | Sem pressa | Sem pressa
+Untimed | Sem relógio | Sem relógio
+Your tables | As tuas mesas | Suas mesas
+Return to game | Voltar ao jogo | Voltar ao jogo
+Go to lobby | Ir para o salão | Ir para o início
+End game for everyone | Terminar o jogo para todos | Encerrar a partida para todos
+Learn to play | Aprender a jogar | Como jogar
+Quick start | Início rápido | Início rápido
+Teach me | Ensina-me a jogar | Me ensine a jogar
+Read the rules | Ler as regras | Ler as regras
+Get help | Ajuda | Ajuda
+Ask Inês | Pergunta à Inês | Pergunte à Inês
+Hint | Pista | Dica
+Show move | Ver jogada | Ver jogada
+Auto Play | Jogar automaticamente | Jogar automaticamente
+Confirm | Confirmar | Confirmar
+Undo | Desfazer | Desfazer
+Restore | Repor | Restaurar
+Draw | Biscar | Comprar
+Pass | Passar | Passar
+End turn | Terminar | Encerrar
+Replay last turn | Rever a última jogada | Rever última jogada
+Related | Afins | Afinidade
+By rank | Por valor | Por valor
+By suit | Por naipe | Por naipe
+Talk | Falar | Falar
+Daily puzzle | Desafio diário | Desafio diário
+Stats | Estatísticas | Estatísticas
+Settings | Definições | Configurações
+Card deck | Baralho | Baralho
+Table talk | Conversa à mesa | Papo na mesa
+Connection details | Detalhes da ligação | Detalhes da conexão
+
+End of the Mexe-Mexe 1.7 guide.
